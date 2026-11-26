@@ -93,12 +93,12 @@ const App = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           
-            {/* SEU PROJETO REAL */}
+            {/* Termometro Geladeira */}
             <CardProjeto
               titulo="Controle de Temperatura "
               descricao="Sistema para controle de temperatura de insulinas. Alertas pelo Telegram de Desvios, IoT na prática, relatórios de controle mensal."
               tags={['Iot', 'Arduino', 'BOT Telegram', 'Digital Ocean', 'PostgreSQL']}
-              linkGithub="https://github.com/rafaolivato/fmd"
+              linkGithub="https://github.com/rafaolivato/termometro_geladeira"
               imagem="/projetos/temperatura2.png"
               fotosGaleria={[
                 '/projetos/temperatura.png',
