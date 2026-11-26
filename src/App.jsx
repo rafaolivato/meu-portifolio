@@ -92,7 +92,22 @@ const App = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
             {/* SEU PROJETO REAL */}
+            <CardProjeto
+              titulo="Controle de Temperatura "
+              descricao="Sistema para controle de temperatura de insulinas. Alertas pelo Telegram de Desvios, IoT na prática, relatórios de controle mensal."
+              tags={['Iot', 'Arduino', 'BOT Telegram', 'Digital Ocean', 'PostgreSQL']}
+              linkGithub="https://github.com/rafaolivato/fmd"
+              imagem="/projetos/temperatura2.png"
+              fotosGaleria={[
+                '/projetos/temperatura.png',
+                '/projetos/temperatura3.jpeg',
+                '/projetos/temperatura4.jpeg',
+                '/projetos/temperatura5.jpeg'
+              ]}
+            />
+              {/* SEU PROJETO REAL */}
             <CardProjeto
               titulo="Gestão Nacional de Medicamentos"
               descricao="Sistema ERP completo para logística farmacêutica municipal. Controle de estoque, rastreabilidade de lotes, dispensação assistida e relatórios de auditoria."
